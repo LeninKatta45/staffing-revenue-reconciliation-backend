@@ -1,0 +1,53 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Byte-compiled / Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Databases & local audit run history (SENSITIVE / RUNTIME DATA)
+*.db
+*.sqlite
+*.sqlite3
+audit_history.db
+
+# Generated reports & exports
+output/
+*.xlsx
+*.xls
+Revenue_Assurance_Report.xlsx
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.cert
+*.crt
+
+# Protect against accidental staging of real client payroll/VMS dumps
+# Only allow tracking the 3 sanitized demo sample files
+data/*
+!data/Contract_Rates.csv
+!data/Payroll_Dump.csv
+!data/VMS_Export.csv
+
+# IDE & Editor folders
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
